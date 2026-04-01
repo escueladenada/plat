@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud Enviada - Banco Plata</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #000000; color: #ffffff; font-family: 'Inter', sans-serif; }
+        .bg-card { background-color: #111111; border: 1px solid #222; }
+        .btn-primary { background-color: #f25006; }
+        .check-icon { 
+            width: 60px; height: 60px; /* Reducido de 80px */
+            background: #f25006; border-radius: 50%; 
+            display: flex; align-items: center; justify-content: center; margin: 0 auto;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade { animation: fadeIn 0.6s ease-out forwards; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen px-6 py-4 items-center justify-center text-center">
+
+    <div class="max-w-sm w-full animate-fade">
+        <img src="logo+1.png" alt="Logo" class="h-6 mb-8 mx-auto"> <div class="check-icon mb-5 shadow-[0_0_20px_rgba(242,80,6,0.2)]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+        </div>
+
+        <h1 class="text-2xl font-bold mb-3 tracking-tight">¡Solicitud recibida!</h1> <p class="text-gray-400 text-base mb-6 px-1"> Su solicitud está bajo revisión. Al comprobar que los datos fueron correctos, sus fondos serán acreditados en un estimado de **24 horas hábiles**.
+        </p>
+
+        <div class="bg-card rounded-3xl p-5 mb-8 text-left">
+            <p class="text-[10px] text-gray-500 uppercase tracking-widest mb-1 font-bold">Monto pre-aprobado</p>
+            <h2 class="text-2xl font-bold text-white mb-3">$40,000.00 <span class="text-xs font-normal text-gray-400">MXN</span></h2> <div class="h-[1px] bg-gray-800 w-full mb-3"></div>
+            <div class="flex items-start space-x-2.5">
+                <div class="mt-0.5">
+                    <svg class="h-3.5 w-3.5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                </div>
+                <p class="text-xs text-gray-400 leading-normal">El crédito seleccionado será transferido automáticamente tras la validación de identidad.</p>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <a href="https://bancoplata.mx/es/card/credit/auth?redirectUrl=%2Fes%2Fcard%2Fcredit" 
+               class="btn-primary block w-full py-4 rounded-2xl font-bold text-lg hover:brightness-110 transition-all shadow-md shadow-orange-900/10">
+                Finalizar y salir
+            </a>
+            
+            <p class="text-[9px] text-gray-600 px-4 leading-tight"> Banco Plata S.A. de C.V. Institución de Banca Múltiple. 
+                Consulta términos y condiciones en nuestro portal oficial.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
